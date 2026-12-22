@@ -12,6 +12,8 @@
 
 **An explainable anomaly dashboard for industrial (OT) telemetry:** a statistical detector decides whether a reading is anomalous and which sensors drive it, and an LLM only explains that verdict, with a rule-based fallback when the LLM is unavailable.
 
+**[Case study](https://senanur-cetin.vercel.app/projects/ot-sentinel)** by [Senanur Çetin](https://senanur-cetin.vercel.app/).
+
 ## Key results
 
 Seven detectors evaluated on the public [BATADAL](https://www.batadal.net/data.html) water-distribution attack benchmark (43 signals, hourly, 14 attacks in two files), all held to the **same false-alarm budget**. Detectors learn from a year of attack-free data; the headline is a later, unseen test file. Protocol v3 was [fixed before its first run](docs/protocol-v3.md).
