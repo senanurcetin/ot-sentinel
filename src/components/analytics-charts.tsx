@@ -30,7 +30,7 @@ const formatTime = (time: string) => new Date(time).toLocaleTimeString([], { hou
 
 export default function AnalyticsCharts({ data, connectionState }: AnalyticsChartsProps) {
   return (
-    <Card className="nexus-panel h-full">
+    <Card className="nexusena-panel h-full">
       <CardHeader>
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div>
@@ -41,16 +41,16 @@ export default function AnalyticsCharts({ data, connectionState }: AnalyticsChar
                 : 'Simulated telemetry · latest 60 monitoring samples'}
             </p>
           </div>
-          <span className="nexus-chart-count" data-state={connectionState} aria-label={`${data.length} telemetry samples received`}>
+          <span className="nexusena-chart-count" data-state={connectionState} aria-label={`${data.length} telemetry samples received`}>
             {data.length} samples
           </span>
         </div>
       </CardHeader>
-      <CardContent className="nexus-chart-surface grid grid-cols-1 gap-6 md:grid-cols-2">
+      <CardContent className="nexusena-chart-surface grid grid-cols-1 gap-6 md:grid-cols-2">
         <div className="flex h-64 min-h-0 flex-col">
           <h3 className="mb-2 text-sm font-medium text-muted-foreground">Temperature (°C)</h3>
           {data.length === 0 ? (
-            <div className="nexus-chart-placeholder" role="status">
+            <div className="nexusena-chart-placeholder" role="status">
               {connectionState === 'unavailable' ? 'Temperature telemetry unavailable' : 'Waiting for temperature samples'}
             </div>
           ) : (
@@ -91,7 +91,7 @@ export default function AnalyticsCharts({ data, connectionState }: AnalyticsChar
         <div className="flex h-64 min-h-0 flex-col">
           <h3 className="mb-2 text-sm font-medium text-muted-foreground">Network Traffic (KB/s)</h3>
           {data.length === 0 ? (
-            <div className="nexus-chart-placeholder" role="status">
+            <div className="nexusena-chart-placeholder" role="status">
               {connectionState === 'unavailable' ? 'Network telemetry unavailable' : 'Waiting for network samples'}
             </div>
           ) : (

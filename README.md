@@ -1,6 +1,6 @@
 # OT-Sentinel
 
-<p align="right"><img src="docs/assets/nexus-official-midnight.svg" alt="NEXUS Official Midnight brand" width="220"></p>
+<p align="right"><img src="docs/assets/nexusena-official-midnight.svg" alt="NEXUSENA Official Midnight brand" width="220"></p>
 
 [![CI](https://github.com/senanurcetin/ot-sentinel/actions/workflows/ci.yml/badge.svg)](https://github.com/senanurcetin/ot-sentinel/actions/workflows/ci.yml)
 [![E2E](https://github.com/senanurcetin/ot-sentinel/actions/workflows/e2e-tests.yml/badge.svg)](https://github.com/senanurcetin/ot-sentinel/actions/workflows/e2e-tests.yml)
@@ -66,17 +66,17 @@ Per-attack tables, data drift and the protocol amendment: [case study](docs/case
 
 ## Demo
 
-![NEXUS OT-Sentinel synthetic telemetry dashboard captured in Chromium at 1440 × 960](docs/assets/nexus-dashboard-normal.png)
+![NEXUSENA OT-Sentinel synthetic telemetry dashboard captured in Chromium at 1440 × 960](docs/assets/nexusena-dashboard-normal.png)
 
 | Alert with rule-based guidance | Why this score? |
 |---|---|
-| ![NEXUS simulated attack alert (Chromium)](docs/assets/nexus-alert.png) | ![NEXUS simulated attack dashboard (Chromium)](docs/assets/nexus-dashboard-attack.png) |
+| ![NEXUSENA simulated attack alert (Chromium)](docs/assets/nexusena-alert.png) | ![NEXUSENA simulated attack dashboard (Chromium)](docs/assets/nexusena-dashboard-attack.png) |
 
 <details><summary>Mobile (390 × 844) and forensic report</summary>
 
-<img src="docs/assets/nexus-dashboard-mobile.png" width="390" alt="OT-Sentinel NEXUS synthetic monitoring dashboard on a mobile viewport">
+<img src="docs/assets/nexusena-dashboard-mobile.png" width="390" alt="OT-Sentinel NEXUSENA synthetic monitoring dashboard on a mobile viewport">
 
-![NEXUS simulated OT alert forensic report in Chromium](docs/assets/nexus-forensic-report.png)
+![NEXUSENA simulated OT alert forensic report in Chromium](docs/assets/nexusena-forensic-report.png)
 
 </details>
 

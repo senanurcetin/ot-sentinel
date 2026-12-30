@@ -19,7 +19,7 @@ type AuditLogProps = {
 
 export default function AuditLog({ logs }: AuditLogProps) {
   return (
-    <Card className="nexus-panel">
+    <Card className="nexusena-panel">
       <CardHeader className="flex flex-row items-center justify-between">
         <CardTitle className="text-base font-semibold">Audit Log</CardTitle>
         <span className="text-xs text-muted-foreground">Showing last {logs.length} events</span>

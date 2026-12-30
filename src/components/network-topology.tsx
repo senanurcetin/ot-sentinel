@@ -18,15 +18,15 @@ export default function NetworkTopology({ status }: NetworkTopologyProps) {
   const pathColor = isCritical ? '#f37a88' : isNominal ? '#4ea8ff' : '#496886';
 
   return (
-    <Card className="nexus-panel nexus-map-card h-full">
+    <Card className="nexusena-panel nexusena-map-card h-full">
       <CardHeader className="space-y-2">
         <div className="flex flex-wrap items-start justify-between gap-3">
           <div>
             <h2 className="text-base font-semibold">Network Topology</h2>
             <p className="mt-1 text-xs text-muted-foreground">Conceptual OT route · illustrative, not discovered assets</p>
           </div>
-          <span className="nexus-map-verdict" data-status={status} role="status">
-            <span className="nexus-map-led" aria-hidden="true" />{verdictLabel}
+          <span className="nexusena-map-verdict" data-status={status} role="status">
+            <span className="nexusena-map-led" aria-hidden="true" />{verdictLabel}
           </span>
         </div>
         {status === 'UNKNOWN' && (
@@ -34,21 +34,21 @@ export default function NetworkTopology({ status }: NetworkTopologyProps) {
         )}
       </CardHeader>
       <CardContent className="min-w-0">
-        <div className="nexus-map-viewport" tabIndex={0} role="region" aria-label="Scrollable illustrative network map">
-          <svg className="nexus-map-svg" viewBox="0 0 470 176" role="img"
+        <div className="nexusena-map-viewport" tabIndex={0} role="region" aria-label="Scrollable illustrative network map">
+          <svg className="nexusena-map-svg" viewBox="0 0 470 176" role="img"
             aria-label={`Simulated Internet, firewall, gateway and two PLCs. Detector state: ${status}.`}>
             <defs>
-              <linearGradient id="nexus-map-panel" x1="0" y1="0" x2="1" y2="1">
+              <linearGradient id="nexusena-map-panel" x1="0" y1="0" x2="1" y2="1">
                 <stop offset="0" stopColor="#173858" />
                 <stop offset="1" stopColor="#0b233d" />
               </linearGradient>
-              <pattern id="nexus-map-grid" width="20" height="20" patternUnits="userSpaceOnUse">
+              <pattern id="nexusena-map-grid" width="20" height="20" patternUnits="userSpaceOnUse">
                 <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#456789" strokeWidth="0.4" opacity="0.35" />
               </pattern>
             </defs>
             <rect width="470" height="176" rx="13" fill="#091d32" />
-            <rect x="1" y="1" width="468" height="174" rx="12" fill="url(#nexus-map-grid)" stroke="#2e5273" strokeWidth="1" />
-            <text x="18" y="22" fontSize="9" letterSpacing="1.5" fill="#82b7e9">NEXUS / CONCEPTUAL NETWORK MAP</text>
+            <rect x="1" y="1" width="468" height="174" rx="12" fill="url(#nexusena-map-grid)" stroke="#2e5273" strokeWidth="1" />
+            <text x="18" y="22" fontSize="9" letterSpacing="1.5" fill="#82b7e9">NEXUSENA / CONCEPTUAL NETWORK MAP</text>
             <text x="451" y="22" textAnchor="end" fontSize="9" fill="#9bb5d2">SIMULATED</text>
 
             <g fill="none" stroke={pathColor} strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
@@ -62,7 +62,7 @@ export default function NetworkTopology({ status }: NetworkTopologyProps) {
               return (
                 <g key={index}>
                   <rect x={x - 34} y={y - 25} width="68" height="52" rx="10"
-                    fill="url(#nexus-map-panel)" stroke={index > 2 ? '#315576' : nodeColor} strokeWidth="1.3" />
+                    fill="url(#nexusena-map-panel)" stroke={index > 2 ? '#315576' : nodeColor} strokeWidth="1.3" />
                   <rect x={x - 26} y={y - 17} width="52" height="36" rx="6"
                     fill="rgba(78,168,255,0.06)" />
                 </g>
@@ -70,7 +70,7 @@ export default function NetworkTopology({ status }: NetworkTopologyProps) {
             })}
             {/* Native SVG strokes remain visible in browsers that do not render
                 HTML/Lucide nodes inside SVG foreignObject elements. */}
-            <g className="nexus-map-icon" fill="none" stroke={nodeColor} strokeWidth="1.9"
+            <g className="nexusena-map-icon" fill="none" stroke={nodeColor} strokeWidth="1.9"
               strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
               <circle cx="54" cy="86" r="14" />
               <path d="M40 86h28M54 72c-8 6-8 22 0 28M54 72c8 6 8 22 0 28M42 80h24M42 92h24" />
@@ -93,13 +93,13 @@ export default function NetworkTopology({ status }: NetworkTopologyProps) {
                 fontSize="10" fontWeight="600" fill="#d2e4f9">{name}</text>
             ))}
             {isCritical && <g fill="#f37a88">
-              <circle className="nexus-map-pulse" cx="109" cy="86" r="4" />
-              <circle className="nexus-map-pulse" cx="218" cy="86" r="4" />
+              <circle className="nexusena-map-pulse" cx="109" cy="86" r="4" />
+              <circle className="nexusena-map-pulse" cx="218" cy="86" r="4" />
             </g>}
           </svg>
         </div>
-        <div className="nexus-map-footer">
-          <span><span className="nexus-map-key" style={{ background: pathColor }} /> Monitored path (illustrative)</span>
+        <div className="nexusena-map-footer">
+          <span><span className="nexusena-map-key" style={{ background: pathColor }} /> Monitored path (illustrative)</span>
           <span className="inline-flex items-center gap-1"><ArrowRight size={12} /> Detector: {status}</span>
         </div>
       </CardContent>

@@ -4,9 +4,9 @@ import { Toaster } from '@/components/ui/toaster';
 import { cn } from '@/lib/utils';
 
 export const metadata: Metadata = {
-  title: 'OT-Sentinel | NEXUS',
-  description: 'NEXUS OT-Sentinel: explainable industrial anomaly detection using synthetic telemetry and independently labelled offline BATADAL research.',
-  icons: { icon: '/nexus-x.svg' },
+  title: 'OT-Sentinel | NEXUSENA',
+  description: 'NEXUSENA OT-Sentinel: explainable industrial anomaly detection using synthetic telemetry and independently labelled offline BATADAL research.',
+  icons: { icon: '/nexusena-x.svg' },
 };
 
 export default function RootLayout({

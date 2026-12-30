@@ -68,16 +68,16 @@
   }
 }
 
-/* NEXUS / OT-Sentinel production surface; theme colors keep their semantic roles. */
-.nexus-dashboard {
+/* NEXUSENA / OT-Sentinel production surface; theme colors keep their semantic roles. */
+.nexusena-dashboard {
   background: radial-gradient(ellipse at 88% 3%, rgba(78,168,255,.12), transparent 35%),
               radial-gradient(ellipse at 25% 95%, rgba(143,155,255,.06), transparent 42%),
               hsl(var(--background));
 }
-.nexus-masthead { background: linear-gradient(90deg, #071b30 0%, #0d2945 55%, #091e35 100%); }
-.nexus-wordmark { color: #4ea8ff; font-size: .66rem; line-height: 1; font-weight: 800; letter-spacing: .22em; }
-.nexus-product { color: #f0f7ff; font-weight: 760; letter-spacing: -.035em; }
-.nexus-hero {
+.nexusena-masthead { background: linear-gradient(90deg, #071b30 0%, #0d2945 55%, #091e35 100%); }
+.nexusena-wordmark { color: #4ea8ff; font-size: .66rem; line-height: 1; font-weight: 800; letter-spacing: .22em; }
+.nexusena-product { color: #f0f7ff; font-weight: 760; letter-spacing: -.035em; }
+.nexusena-hero {
   position: relative;
   overflow: hidden;
   padding: clamp(20px, 2.6vw, 36px);
@@ -86,74 +86,74 @@
   background: linear-gradient(115deg, #123454 0%, #0b2642 57%, #0a1b34 100%);
   box-shadow: 0 24px 52px rgba(0, 6, 18, .26), inset 0 1px 0 rgba(166, 204, 252, .12);
 }
-.nexus-hero::after { content: ""; position: absolute; top: -205px; right: -80px; width: 320px; height: 320px; border-radius: 50%; pointer-events: none; background: radial-gradient(circle, rgba(78,168,255,.24), transparent 70%); }
-.nexus-kicker { color: #8dc6ff; text-transform: uppercase; letter-spacing: .14em; font-size: .72rem; font-weight: 760; }
-.nexus-source-tag { border: 1px solid rgba(117,176,245,.33); border-radius: 7px; color: #d6e8fe; background: rgba(4,24,43,.55); padding: 7px 10px; font-size: .66rem; font-weight: 720; letter-spacing: .055em; }
-.nexus-panel { border: 1px solid #234869; border-radius: 16px; background: linear-gradient(148deg, rgba(18,48,77,.97), rgba(9,29,49,.99)); box-shadow: 0 14px 32px rgba(0,8,24,.22), inset 0 1px 0 rgba(170,210,255,.055); }
-.nexus-metric { border-top: 2px solid rgba(78,168,255,.56); }
-.nexus-metric [class*="text-2xl"] { letter-spacing: -.045em; font-variant-numeric: tabular-nums; }
-.nexus-chart-surface { border-radius: 12px; }
-.nexus-section-label { color: #9fcfff; font-weight: 730; font-size: .71rem; letter-spacing: .14em; text-transform: uppercase; }
-.nexus-dashboard :focus-visible { outline: 2px solid #4ea8ff; outline-offset: 3px; }
+.nexusena-hero::after { content: ""; position: absolute; top: -205px; right: -80px; width: 320px; height: 320px; border-radius: 50%; pointer-events: none; background: radial-gradient(circle, rgba(78,168,255,.24), transparent 70%); }
+.nexusena-kicker { color: #8dc6ff; text-transform: uppercase; letter-spacing: .14em; font-size: .72rem; font-weight: 760; }
+.nexusena-source-tag { border: 1px solid rgba(117,176,245,.33); border-radius: 7px; color: #d6e8fe; background: rgba(4,24,43,.55); padding: 7px 10px; font-size: .66rem; font-weight: 720; letter-spacing: .055em; }
+.nexusena-panel { border: 1px solid #234869; border-radius: 16px; background: linear-gradient(148deg, rgba(18,48,77,.97), rgba(9,29,49,.99)); box-shadow: 0 14px 32px rgba(0,8,24,.22), inset 0 1px 0 rgba(170,210,255,.055); }
+.nexusena-metric { border-top: 2px solid rgba(78,168,255,.56); }
+.nexusena-metric [class*="text-2xl"] { letter-spacing: -.045em; font-variant-numeric: tabular-nums; }
+.nexusena-chart-surface { border-radius: 12px; }
+.nexusena-section-label { color: #9fcfff; font-weight: 730; font-size: .71rem; letter-spacing: .14em; text-transform: uppercase; }
+.nexusena-dashboard :focus-visible { outline: 2px solid #4ea8ff; outline-offset: 3px; }
 @media (prefers-reduced-motion: reduce) {
-  .nexus-dashboard *, .nexus-dashboard *::before, .nexus-dashboard *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+  .nexusena-dashboard *, .nexusena-dashboard *::before, .nexusena-dashboard *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
 }
 
 /* Source-aware chart capsules and honest empty monitoring state. */
-.nexus-chart-count { display:inline-flex;flex-shrink:0;border:1px solid rgba(143,155,255,.35);border-radius:7px;padding:5px 9px;background:rgba(17,39,69,.78);color:#d4d9ff;font-size:.69rem;font-variant-numeric:tabular-nums;font-weight:740; }
-.nexus-chart-placeholder { display:flex;flex:1 1 auto;min-height:0;width:100%;align-items:center;justify-content:center;text-align:center;padding:16px;border:1px dashed rgba(113,159,206,.3);border-radius:11px;background:linear-gradient(120deg,rgba(9,30,52,.42),rgba(15,42,70,.38));color:#b4c9e1;font-size:.78rem;font-weight:600; }
-.nexus-panel .recharts-cartesian-grid-horizontal line { stroke:rgba(119,159,206,.17); }
-.nexus-panel .recharts-cartesian-axis-tick-value { fill:#abc5df; }
-@media (max-width:680px) { .nexus-chart-count { font-size:.64rem; } }
+.nexusena-chart-count { display:inline-flex;flex-shrink:0;border:1px solid rgba(143,155,255,.35);border-radius:7px;padding:5px 9px;background:rgba(17,39,69,.78);color:#d4d9ff;font-size:.69rem;font-variant-numeric:tabular-nums;font-weight:740; }
+.nexusena-chart-placeholder { display:flex;flex:1 1 auto;min-height:0;width:100%;align-items:center;justify-content:center;text-align:center;padding:16px;border:1px dashed rgba(113,159,206,.3);border-radius:11px;background:linear-gradient(120deg,rgba(9,30,52,.42),rgba(15,42,70,.38));color:#b4c9e1;font-size:.78rem;font-weight:600; }
+.nexusena-panel .recharts-cartesian-grid-horizontal line { stroke:rgba(119,159,206,.17); }
+.nexusena-panel .recharts-cartesian-axis-tick-value { fill:#abc5df; }
+@media (max-width:680px) { .nexusena-chart-count { font-size:.64rem; } }
 
 /* Distinguish detector risk (SECURE/CRITICAL) from network/transport health. */
-.nexus-connection-indicator {
+.nexusena-connection-indicator {
   display:inline-flex; align-items:center; gap:7px;
   border:1px solid rgba(144,182,223,.35); border-radius:7px;
   background:rgba(6,25,43,.78); padding:7px 10px;
   color:#b7cae3; letter-spacing:.055em; font-size:.66rem; font-weight:760;
 }
-.nexus-connection-dot { width:8px;height:8px;flex:0 0 8px;border-radius:50%;background:#9eb3cb; }
-.nexus-connection-indicator[data-state="active"] { color:#8ce8bf;border-color:rgba(67,201,157,.43); }
-.nexus-connection-indicator[data-state="active"] .nexus-connection-dot { background:#43c99d; }
-.nexus-connection-indicator[data-state="unavailable"] { color:#f9ce8d;border-color:rgba(246,185,95,.5); }
-.nexus-connection-indicator[data-state="unavailable"] .nexus-connection-dot { background:#f6b95f; }
-@media(max-width:680px) { .nexus-connection-indicator { line-height:1.35; font-size:.62rem; } }
+.nexusena-connection-dot { width:8px;height:8px;flex:0 0 8px;border-radius:50%;background:#9eb3cb; }
+.nexusena-connection-indicator[data-state="active"] { color:#8ce8bf;border-color:rgba(67,201,157,.43); }
+.nexusena-connection-indicator[data-state="active"] .nexusena-connection-dot { background:#43c99d; }
+.nexusena-connection-indicator[data-state="unavailable"] { color:#f9ce8d;border-color:rgba(246,185,95,.5); }
+.nexusena-connection-indicator[data-state="unavailable"] .nexusena-connection-dot { background:#f6b95f; }
+@media(max-width:680px) { .nexusena-connection-indicator { line-height:1.35; font-size:.62rem; } }
 
 /* Portfolio-grade security map: descriptive route, not actual asset discovery. */
-.nexus-map-card { min-width:0; overflow:hidden; }
-.nexus-map-verdict {
+.nexusena-map-card { min-width:0; overflow:hidden; }
+.nexusena-map-verdict {
  display:inline-flex; align-items:center; gap:7px; padding:6px 9px;
  border:1px solid #426487; border-radius:7px; background:#0a223b;
  font-size:.61rem; font-weight:760; letter-spacing:.065em; color:#a8cce9;
 }
-.nexus-map-led { width:7px;height:7px;flex:0 0 7px;border-radius:50%;background:#87a9ce; }
-.nexus-map-verdict[data-status="SECURE"] { color:#a1eacb; border-color:rgba(67,201,157,.43); }
-.nexus-map-verdict[data-status="SECURE"] .nexus-map-led { background:#43c99d; }
-.nexus-map-verdict[data-status="CRITICAL"] { color:#ffafb9; border-color:rgba(243,122,136,.48); }
-.nexus-map-verdict[data-status="CRITICAL"] .nexus-map-led { background:#f37a88; }
-.nexus-map-viewport {
+.nexusena-map-led { width:7px;height:7px;flex:0 0 7px;border-radius:50%;background:#87a9ce; }
+.nexusena-map-verdict[data-status="SECURE"] { color:#a1eacb; border-color:rgba(67,201,157,.43); }
+.nexusena-map-verdict[data-status="SECURE"] .nexusena-map-led { background:#43c99d; }
+.nexusena-map-verdict[data-status="CRITICAL"] { color:#ffafb9; border-color:rgba(243,122,136,.48); }
+.nexusena-map-verdict[data-status="CRITICAL"] .nexusena-map-led { background:#f37a88; }
+.nexusena-map-viewport {
  overflow-x:auto; overflow-y:hidden; border-radius:13px; min-width:0;
  background:#091d32; scrollbar-color:#315b81 #091d32;
 }
-.nexus-map-viewport:focus-visible { outline:2px solid #4ea8ff; outline-offset:3px; }
-.nexus-map-svg { width:100%; min-width:440px; height:auto; display:block; }
-.nexus-map-icon { pointer-events:none; }
-.nexus-map-footer {
+.nexusena-map-viewport:focus-visible { outline:2px solid #4ea8ff; outline-offset:3px; }
+.nexusena-map-svg { width:100%; min-width:440px; height:auto; display:block; }
+.nexusena-map-icon { pointer-events:none; }
+.nexusena-map-footer {
  display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between;
  gap:8px; padding:12px 2px 0; color:#a5c1df; font-size:.67rem; font-weight:610;
 }
-.nexus-map-footer span { display:inline-flex; align-items:center; gap:7px; }
-.nexus-map-key { width:16px;height:3px; border-radius:2px; }
-.nexus-map-pulse { animation:nexus-map-alert 1.9s ease-in-out infinite; transform-origin:center; }
-@keyframes nexus-map-alert { 0%,100% { opacity:.35; } 55% { opacity:1; } }
-@media(prefers-reduced-motion:reduce) { .nexus-map-pulse { animation:none; } }
+.nexusena-map-footer span { display:inline-flex; align-items:center; gap:7px; }
+.nexusena-map-key { width:16px;height:3px; border-radius:2px; }
+.nexusena-map-pulse { animation:nexusena-map-alert 1.9s ease-in-out infinite; transform-origin:center; }
+@keyframes nexusena-map-alert { 0%,100% { opacity:.35; } 55% { opacity:1; } }
+@media(prefers-reduced-motion:reduce) { .nexusena-map-pulse { animation:none; } }
 
 /* Keep disconnected historical samples valuable without calling them live. */
-.nexus-chart-count[data-state="unavailable"] {
+.nexusena-chart-count[data-state="unavailable"] {
  border-color:rgba(246,185,95,.52); color:#f9ce8d;
  background:rgba(107,75,37,.19);
 }
-.nexus-chart-count[data-state="active"] {
+.nexusena-chart-count[data-state="active"] {
  border-color:rgba(67,201,157,.39);color:#9aefce;
 }

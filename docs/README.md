@@ -16,7 +16,7 @@ OT-Sentinel is an **industrial-security demonstration and offline research portf
 | Self-reported operator verdicts and API responses | [Feedback contract](operator-feedback-analytics.md) | User-submitted *labels*; not attack ground truth or detector false-positive rate |
 | Public-demo login and identity boundary | [Demo access](demo-access.md), [threat model](threat-model.md) | Optional shared password is not per-user OT authorization; Preview SSO is independent |
 | CI and branch merge checks | [CI coverage](ci-coverage-contract.md) | Automatic CircleCI quality and GitHub security checks must pass on exact PR HEAD |
-| NEXUS visuals | [Brand rules](NEXUS_OFFICIAL_BRAND.md) | CI does not replace human visual/accessibility review |
+| NEXUSENA visuals | [Brand rules](NEXUSENA_OFFICIAL_BRAND.md) | CI does not replace human visual/accessibility review |
 | Fixed-before-run temporal analysis | [Protocol v3](protocol-v3.md) | Use predeclared rules; do not change benchmarks after seeing the holdout |
 
 ## Status and release decisions

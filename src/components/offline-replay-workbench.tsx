@@ -137,7 +137,7 @@ export default function OfflineReplayWorkbench() {
     <div className="min-h-screen bg-background text-foreground">
       <main className="mx-auto max-w-6xl space-y-8 px-4 py-8 sm:px-8">
         <nav className="flex flex-wrap items-center justify-between gap-3 text-sm">
-          <span className="font-semibold tracking-[.2em] text-primary">NEXUS / OT-SENTINEL</span>
+          <span className="font-semibold tracking-[.2em] text-primary">NEXUSENA / OT-SENTINEL</span>
           <Link href="/" className="text-muted-foreground underline-offset-4 hover:underline">
             Back to monitoring dashboard
           </Link>

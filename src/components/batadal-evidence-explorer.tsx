@@ -29,7 +29,7 @@ export function BatadalEvidenceExplorer() {
     <div className="space-y-7" data-testid="batadal-evidence-explorer">
       <header className="space-y-2">
         <p className="text-xs font-semibold uppercase tracking-[0.25em] text-cyan-500">
-          NEXUS / Research intelligence / Offline benchmark
+          NEXUSENA / Research intelligence / Offline benchmark
         </p>
         <h1 className="text-3xl font-semibold tracking-tight">BATADAL signal evidence explorer</h1>
         <p className="max-w-3xl text-sm leading-6 text-muted-foreground">
