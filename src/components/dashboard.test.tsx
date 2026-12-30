@@ -108,10 +108,10 @@ describe('Dashboard', () => {
     expect(screen.getByText('Waiting for network samples')).toBeInTheDocument();
   });
 
-  it('renders the NEXUS visual identity with truthful demo provenance', () => {
+  it('renders the NEXUSENA visual identity with truthful demo provenance', () => {
     mockFetch(() => sample());
     render(<Dashboard />);
-    expect(screen.getByText('NEXUS')).toBeInTheDocument();
+    expect(screen.getByText('NEXUSENA')).toBeInTheDocument();
     expect(screen.getByText('Industrial Security Overview')).toBeInTheDocument();
     expect(screen.getByRole('link', { name: 'VIEW CASE STUDY →' })).toHaveAttribute('href', '/case-study');
     expect(screen.getByRole('link', { name: 'OFFLINE REPLAY →' })).toHaveAttribute('href', '/offline-replay');

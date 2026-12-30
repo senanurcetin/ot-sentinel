@@ -201,7 +201,7 @@ export default function Dashboard() {
     : null;
 
   return (
-    <div className="nexus-dashboard flex h-screen w-full flex-col bg-background font-body">
+    <div className="nexusena-dashboard flex h-screen w-full flex-col bg-background font-body">
       <Header 
         isAttackMode={isAttackMode} 
         onAttackModeChange={handleAttackModeChange} 
@@ -209,28 +209,28 @@ export default function Dashboard() {
       />
       <main className="flex-1 p-4 sm:p-6 lg:p-8 overflow-y-auto">
         <div className="mx-auto w-full max-w-[1740px] space-y-6">
-          <section className="nexus-hero" aria-label="OT security monitoring overview">
-            <div className="nexus-kicker mb-3">NEXUS / OT SECURITY INTELLIGENCE · 02</div>
+          <section className="nexusena-hero" aria-label="OT security monitoring overview">
+            <div className="nexusena-kicker mb-3">NEXUSENA / OT SECURITY INTELLIGENCE · 02</div>
             <div className="relative z-[1] flex flex-wrap items-end justify-between gap-4">
               <div>
                 <h2 className="text-2xl font-bold tracking-tight text-foreground sm:text-3xl">Industrial Security Overview</h2>
                 <p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted-foreground">Live application simulation · statistical anomaly scoring · explainable industrial telemetry</p>
               </div>
               <div className="flex flex-wrap gap-2" aria-label="Source and status">
-                <span className="nexus-connection-indicator" data-state={connectionState} role="status" aria-live="polite">
-                  <span className="nexus-connection-dot" aria-hidden="true" />
+                <span className="nexusena-connection-indicator" data-state={connectionState} role="status" aria-live="polite">
+                  <span className="nexusena-connection-dot" aria-hidden="true" />
                   {connectionState === 'active' ? 'DEMO TELEMETRY CONNECTED'
                     : connectionState === 'unavailable' ? 'TELEMETRY INTERRUPTED' : 'CONNECTING TO DEMO STREAM'}
                 </span>
-                <span className="nexus-source-tag">SIMULATED OT STREAM</span>
-                <span className="nexus-source-tag">STATISTICAL DETECTOR</span>
-                <span className="nexus-source-tag">NOT PHYSICAL PLANT DATA</span>
-                <Link href="/case-study" className="nexus-source-tag inline-flex items-center focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary sm:hidden">VIEW CASE STUDY →</Link>
-                <Link href="/offline-replay" className="nexus-source-tag inline-flex items-center focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary sm:hidden">OFFLINE REPLAY →</Link>
+                <span className="nexusena-source-tag">SIMULATED OT STREAM</span>
+                <span className="nexusena-source-tag">STATISTICAL DETECTOR</span>
+                <span className="nexusena-source-tag">NOT PHYSICAL PLANT DATA</span>
+                <Link href="/case-study" className="nexusena-source-tag inline-flex items-center focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary sm:hidden">VIEW CASE STUDY →</Link>
+                <Link href="/offline-replay" className="nexusena-source-tag inline-flex items-center focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary sm:hidden">OFFLINE REPLAY →</Link>
               </div>
             </div>
           </section>
-          <div className="nexus-section-label">01 / Operational security posture</div>
+          <div className="nexusena-section-label">01 / Operational security posture</div>
           <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-6">
             <MetricCard
               title="System Status"
@@ -266,7 +266,7 @@ export default function Dashboard() {
               description="Critical events in this session"
             />
           </div>
-          <div className="nexus-section-label">02 / Network and anomaly observability</div>
+          <div className="nexusena-section-label">02 / Network and anomaly observability</div>
           <div className="grid grid-cols-1 gap-6 lg:grid-cols-5">
             <div className="lg:col-span-2">
               <NetworkTopology status={systemStatus} />
@@ -275,7 +275,7 @@ export default function Dashboard() {
               <AnalyticsCharts data={chartData} connectionState={connectionState} />
             </div>
           </div>
-          <div className="nexus-section-label">03 / Detector evidence and incident history</div>
+          <div className="nexusena-section-label">03 / Detector evidence and incident history</div>
           <SensorContributions
             contributions={visibleMetrics?.per_sensor_contributions ?? []}
             riskScore={visibleMetrics?.risk_score ?? null}

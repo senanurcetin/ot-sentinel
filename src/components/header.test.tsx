@@ -2,9 +2,9 @@ import { fireEvent, render, screen } from '@testing-library/react';
 import Header from '@/components/header';
 
 describe('Header', () => {
-  it('renders the official local NEXUS X mark in the application header', () => {
+  it('renders the official local NEXUSENA X mark in the application header', () => {
     const { container } = render(<Header isAttackMode={false} onAttackModeChange={jest.fn()} onShowReport={jest.fn()} />);
-    const mark = container.querySelector('img[src="/nexus-x.svg"]');
+    const mark = container.querySelector('img[src="/nexusena-x.svg"]');
     expect(mark).not.toBeNull();
     expect(mark).toHaveAttribute('alt', '');
     expect(mark).toHaveAttribute('aria-hidden', 'true');

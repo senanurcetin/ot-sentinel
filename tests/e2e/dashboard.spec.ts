@@ -6,7 +6,7 @@ const attackSwitch = (page: import('@playwright/test').Page) =>
   page.getByRole('switch', { name: 'Simulate Attack' });
 
 test.describe('OT-Sentinel dashboard', () => {
-  test('NEXUS executive SOC is navigable on a 375px phone', async ({ browser }) => {
+  test('NEXUSENA executive SOC is navigable on a 375px phone', async ({ browser }) => {
     const context = await browser.newContext({
       viewport: { width: 375, height: 812 }, isMobile: true, hasTouch: true,
     });
@@ -41,12 +41,12 @@ test.describe('OT-Sentinel dashboard', () => {
     }
   });
 
-  test('NEXUS executive SOC desktop screenshot acceptance', async ({ page }) => {
+  test('NEXUSENA executive SOC desktop screenshot acceptance', async ({ page }) => {
     await page.setViewportSize({ width: 1440, height: 900 });
     await page.goto('/');
     await expect(page.getByText('SIMULATED OT STREAM')).toBeVisible();
     await expect(page.getByRole('heading', { name: 'Industrial Security Overview' })).toBeVisible();
-    await expect(page.locator('.nexus-hero')).toBeVisible();
+    await expect(page.locator('.nexusena-hero')).toBeVisible();
     await expect(page.getByRole('heading', { name: 'Network Topology' })).toBeVisible();
     const output = process.env.E2E_SCREENSHOT_DIR;
     if (output) {
@@ -63,7 +63,7 @@ test.describe('OT-Sentinel dashboard', () => {
     await expect(page.getByText('Historical Analytics')).toBeVisible();
     await expect(page.getByText('Temperature telemetry unavailable')).toBeVisible();
     await expect(page.getByText('Network telemetry unavailable')).toBeVisible();
-    await expect(page.locator('.nexus-connection-indicator')).toHaveAttribute('data-state', 'unavailable');
+    await expect(page.locator('.nexusena-connection-indicator')).toHaveAttribute('data-state', 'unavailable');
     const output = process.env.E2E_SCREENSHOT_DIR;
     if (output) {
       await mkdir(output, { recursive: true });

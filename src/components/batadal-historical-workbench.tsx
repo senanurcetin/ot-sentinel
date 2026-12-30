@@ -41,7 +41,7 @@ export function BatadalHistoricalWorkbench({ dataset = 'dataset04' }: { dataset?
     <div className="space-y-6" data-testid="batadal-historical-workbench">
       <header className="space-y-3">
         <p className="text-xs font-semibold uppercase tracking-[0.25em] text-cyan-500">
-          NEXUS / BATADAL / Source-measured history
+          NEXUSENA / BATADAL / Source-measured history
         </p>
         <h1 className="text-3xl font-semibold">Verified {year} hourly sensor history</h1>
         <p className="max-w-3xl text-sm leading-6 text-muted-foreground">
